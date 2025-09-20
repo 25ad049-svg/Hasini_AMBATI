@@ -1,0 +1,5 @@
+hlo github.
+itHub is a cloud-based platform for developers to store, manage, and collaborate on code using Git, a version control system. 
+Its uses include real-time team collaboration on projects, 
+tracking and reverting changes to code, hosting open-source projects,
+providing robust documentation and project management tools, and building a community for sharing knowledge and improving skills.  
